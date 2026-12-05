@@ -1,0 +1,12 @@
+[
+  { "file": "home", "accent": "peach", "eyebrow": "Quality Engineering", "title": "Quality starts with understanding what matters.", "sub": "Helping teams understand risk and build software that works for the people who use it." },
+  { "file": "about", "accent": "yellow", "eyebrow": "About Me", "title": "I came to quality through curiosity.", "sub": "How I came to Quality Engineering, how I think about quality, and what I'm working on now." },
+  { "file": "case-studies", "accent": "blue", "eyebrow": "Case Studies", "title": "Quality in practice.", "sub": "What I noticed, what I did, and what you can try yourself." },
+  { "file": "quality-is-glue-work", "accent": "blue", "eyebrow": "Case Study", "title": "Quality Is Glue Work", "sub": "What a team of one can do for quality: finding where a project lost the thread and checking AI-drafted tests against their sources." },
+  { "file": "production-escape", "accent": "blue", "eyebrow": "Case Study", "title": "Learning From a Production Escape", "sub": "One thread holding two issues, every role tested, and a release checklist with an owner on every line." },
+  { "file": "ai-job-search", "accent": "blue", "eyebrow": "Case Study", "title": "I Used AI to Search for Jobs. Then I Started Testing the Search.", "sub": "Real misses, stated rules, a score with no formula, and my own records." },
+  { "file": "nimble-not-agile", "accent": "blue", "eyebrow": "Conference Paper · PNSQC 2023", "title": "Nimble, not Agile", "sub": "A flexible QA framework for a team that uses Basecamp's Shape Up method instead of Scrum or Kanban." },
+  { "file": "projects", "accent": "pink", "eyebrow": "Projects", "title": "Things I've built.", "sub": "Small builds that show how I test, including the checks I run on my own work." },
+  { "file": "testing-my-own-portfolio", "accent": "pink", "eyebrow": "Project · Test Automation · Accessibility", "title": "Testing My Own Portfolio", "sub": "My publish checklist, turned into Playwright and axe tests that run on every push." },
+  { "file": "talks", "accent": "blue", "eyebrow": "Talks and Workshops", "title": "Giving people a reason to talk.", "sub": "Structures that get testers and new developers talking, deciding, and building together." }
+]

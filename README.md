@@ -56,3 +56,14 @@ Automated checks catch a share of accessibility problems, not all of them. Keep 
 - One H1 per page; headings step down in order.
 - No email address, secrets, or confidential client details in any file. This repo is public.
 - Writing rules: no em dashes; claims match real experience.
+
+## Share images
+
+The 1200x630 preview images in `images/og/` (what LinkedIn and other sites show for a link) are built from `tools/og/cards.json`. To change one, or add one for a new page, edit that file and run:
+
+```
+npm install
+PW_CHANNEL=chrome node tools/og/build.js
+```
+
+LinkedIn keeps an old preview after a link has been shared. Paste the page into LinkedIn's Post Inspector to refresh it.

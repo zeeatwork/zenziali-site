@@ -8,6 +8,8 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/outfit": "^5.3.0",
     "@playwright/test": "^1.48.0"
   }
 }
