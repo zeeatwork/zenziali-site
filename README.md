@@ -8,6 +8,7 @@ Source for Zenzi Ali's portfolio site, hosted on GitHub Pages.
 - `about.html`: About
 - `case-studies.html`: Case Studies list
 - `quality-is-glue-work.html`: Case study, Quality Is Glue Work
+- `what-ai-still-gets-wrong.html`: Essay, Oh, This Is Great: What AI Still Gets Wrong
 - `images/zenzi-ali.jpg`: About page portrait (620x775, about 40 KB)
 - `styles.css`: shared styles and design tokens (colors, type scale, spacing)
 

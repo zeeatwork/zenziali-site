@@ -11,6 +11,7 @@ const pages = [
   { path: '/nimble-not-agile.html', name: 'Nimble, not Agile' },
   { path: '/ai-job-search.html', name: 'AI Job Search' },
   { path: '/production-escape.html', name: 'Production Escape' },
+  { path: '/what-ai-still-gets-wrong.html', name: 'What AI Still Gets Wrong' },
   { path: '/projects.html', name: 'Projects' },
   { path: '/talks.html', name: 'Talks' },
   { path: '/testing-my-own-portfolio.html', name: 'Testing My Own Portfolio' },
