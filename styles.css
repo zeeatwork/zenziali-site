@@ -1341,3 +1341,58 @@ li {
   margin-top: var(--space-40);
   font-size: var(--small);
 }
+
+/* Tone check figure: one review, two labels */
+.tone-review {
+  margin: 0 0 var(--space-40);
+  padding: var(--space-40);
+  border-left: 4px solid var(--accent, var(--deep-teal));
+  background: var(--warm-ivory);
+  font-size: 1.125rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.tone-labels {
+  display: grid;
+  gap: var(--space-40);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tone-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: var(--space-40);
+  border: 1px solid rgba(32, 38, 40, 0.18);
+  border-top: 6px solid;
+  border-radius: var(--radius-card);
+  line-height: 1.35;
+}
+
+.tone-label--ai { border-top-color: #9c4a33; }
+.tone-label--human { border-top-color: #075e5a; }
+
+.tone-who {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tone-label--ai .tone-who { color: #7a3622; }
+.tone-label--human .tone-who { color: #075e5a; }
+
+.tone-value {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+@media (min-width: 700px) {
+  .tone-labels {
+    grid-template-columns: 1fr 1fr;
+  }
+}

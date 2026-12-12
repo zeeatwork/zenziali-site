@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oh, This Is Great: What AI Still Gets Wrong | Zenzi Ali</title>
+  <meta name="description" content="What years of software testing and months of AI evaluation and data annotation taught Zenzi Ali about where AI falls short, and why human judgment is the part the work needs most.">
+  <link rel="canonical" href="https://zenziali.com/what-ai-still-gets-wrong.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Zenzi Ali">
+  <meta property="og:title" content="Oh, This Is Great: What AI Still Gets Wrong | Zenzi Ali">
+  <meta property="og:description" content="What years of software testing and months of AI evaluation and data annotation taught Zenzi Ali about where AI falls short, and why human judgment is the part the work needs most.">
+  <meta property="og:url" content="https://zenziali.com/what-ai-still-gets-wrong.html">
+  <meta property="og:image" content="https://zenziali.com/images/og/what-ai-still-gets-wrong.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Oh, This Is Great: What AI Still Gets Wrong, an essay by Zenzi Ali">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="e-base.css">
+</head>
+<body class="e e-accent-blue">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="case-studies.html" aria-current="true">Case Studies</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="https://www.linkedin.com/in/zenziali" target="_blank" rel="noopener noreferrer">Connect on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="hero">
+        <div class="wrap wrap--content">
+          <p class="eyebrow">Essay · AI Evaluation</p>
+          <h1>Oh, This Is Great: What AI Still Gets Wrong</h1>
+          <p>In a recent interview, I was asked two questions back to back. First, how was I using AI, personally and professionally? Then, what could I do that AI can't?</p>
+          <p>I didn't think they wanted a textbook answer. They wanted something personal. So I said judgment and experience.</p>
+          <p>That answer was true. But it was short, and I've been thinking about the longer version ever since. I've spent years testing software and, more recently, months doing AI evaluation and data annotation work. That combination has taught me a lot about what AI can do, what it can't, and where my own strengths fit.</p>
+        </div>
+      </header>
+
+      <section class="section section--article" aria-labelledby="believe-heading">
+        <div class="wrap wrap--content">
+          <h2 id="believe-heading">What I believe</h2>
+          <p>AI isn't an all-powerful entity. It's a tool that still depends on people to show it what good work looks like.</p>
+          <p>In data training work, the thing I'm asked for most isn't speed or volume. It's judgment: the kind that comes from experience and know-how. That's the part of me the work actually needs.</p>
+        </div>
+      </section>
+
+      <section class="section section--article" aria-labelledby="taught-heading">
+        <div class="wrap wrap--content">
+          <h2 id="taught-heading">What the work taught me</h2>
+
+          <h3>They wanted my reasoning, not my clicks</h3>
+          <p>Some of my recent work asks subject matter experts to record themselves doing tasks in their own domain. I expected the focus to be the steps and the tools. It wasn't.</p>
+          <p>They wanted the why. What decisions was I making? What were the alternatives? What would a newcomer get wrong? What was my rationale for the order I worked in? And what does done look like?</p>
+          <p>That's the same thinking I do as a tester before I run a single test. It just rarely gets written down.</p>
+          <figure class="pull-quote">
+            <blockquote>
+              <p>In general, we're least aware of what our minds do best.</p>
+            </blockquote>
+            <figcaption>Marvin Minsky, <cite>The Society of Mind</cite> (1986), p. 29</figcaption>
+          </figure>
+          <p>I think that's true for a lot of us. Many of us haven't distilled our process, so we take our own skills for granted. Then we compare ourselves to what AI does easily, and it can feel like we're no match for it, or that we could be replaced. But AI's strengths are the visible ones. Ours are often hidden, even from us. Putting our process into words is how we make that judgment visible.</p>
+
+          <h3>Tone is still hard for AI</h3>
+          <p>One of the most common misses I see is tone, especially sarcasm. When a customer leaves a review saying a new feature is great, or a teammate says the same in Slack, I can usually tell when they mean the opposite. AI gets that wrong fairly often.</p>
+          <figure class="mock accent-clay" aria-labelledby="tone-cap">
+            <span class="mock-label">Illustration · Made-up review</span>
+            <p class="tone-review">"Oh, this is great. The new update logged me out three times today."</p>
+            <ul class="tone-labels">
+              <li class="tone-label tone-label--ai">
+                <span class="tone-who">Model's label</span>
+                <span class="tone-value">Positive</span>
+                <span class="tone-why">It read the word "great."</span>
+              </li>
+              <li class="tone-label tone-label--human">
+                <span class="tone-who">My label</span>
+                <span class="tone-value">Negative (sarcasm)</span>
+                <span class="tone-why">Three logouts in one day is not great.</span>
+              </li>
+            </ul>
+            <figcaption id="tone-cap">The words say positive. The context says the opposite.</figcaption>
+          </figure>
+          <p>Reading tone depends on context: who's talking, what just happened, and what the product has put them through. That's a lot of what testers do all day.</p>
+
+          <h3>Feedback works best as a bug report</h3>
+          <p>When I catch a mistake, I can't just say it feels off. My testing background helps here, because I'm used to writing bug reports.</p>
+          <p>A useful bug report isn't long, but it's specific. It points to data, and someone else (usually a developer) can follow it to recreate or review the issue. Feedback on AI output needs the same things.</p>
+
+          <h3>The everyday tasks surprised me</h3>
+          <p>I assumed AI and robotics were far beyond simple household tasks like folding laundry. Then I spent time labeling where robots struggled and failed at exactly those tasks.</p>
+          <p>The things I take for granted turned out to be some of the hardest for a machine. Robotics researchers have a name for this pattern: <a href="https://en.wikipedia.org/wiki/Moravec%27s_paradox" target="_blank" rel="noopener noreferrer">Moravec's paradox<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+        </div>
+      </section>
+
+      <section class="section section--article" aria-labelledby="changed-heading">
+        <div class="wrap wrap--content">
+          <h2 id="changed-heading">What it changed</h2>
+          <p>AI sounds very confident when it answers a question or a prompt. Seeing its mistakes up close has made me less likely to accept that confidence as the final word.</p>
+          <p>Now I question it, push back when I need to, and go with my own judgment when that's the better call. Confidence isn't evidence. When I used AI to draft test scripts in <a href="quality-is-glue-work.html">Quality Is Glue Work</a>, I added a column asking where each test came from, so I could check it against the source.</p>
+        </div>
+      </section>
+
+      <section class="section section--gray" aria-labelledby="takeaways-heading">
+        <div class="wrap wrap--content">
+          <h2 id="takeaways-heading">Take it with you</h2>
+          <p>If you're a tester thinking about AI evaluation work, you're more prepared than you might think.</p>
+          <ul class="takeaways">
+            <li><strong>Practice describing how you test.</strong> Be ready to explain, in writing and out loud, how you observe, detect, and investigate. That shows your skills carry over to the introductory tasks.</li>
+            <li><strong>Write feedback like a bug report.</strong> Keep it short, specific, and tied to evidence someone else can follow.</li>
+            <li><strong>Notice and note AI's mistakes.</strong> As you work with AI products, keep track of the errors you see and what they commonly get wrong. Push back on the responses you get, and ask for the rationale at any time, not just when something seems off. You'll learn where its confidence comes from and what it may have misread about your request.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="forward-heading">
+        <div class="wrap wrap--content">
+          <h2 id="forward-heading">Looking forward</h2>
+          <p>If I got that interview question again, I'd still start with judgment and experience. Then I'd explain what those words mean in practice: reading tone, explaining my reasoning, giving evidence instead of a feeling, and knowing when a confident answer still needs checking.</p>
+          <p>That's why I'm hopeful. The more time I spend with AI, the clearer it is that the human part of the work still matters, and that testers already practice it every day.</p>
+        </div>
+      </section>
+
+    </article>
+
+    <section class="section section--teal" aria-labelledby="cta-heading">
+      <div class="wrap wrap--content">
+        <h2 id="cta-heading">Let's Talk Quality</h2>
+        <p>If you're building a team, solving an interesting quality problem, or just want to talk about testing, I'd be glad to connect.</p>
+        <div class="button-row">
+          <a class="button button--reversed" href="https://www.linkedin.com/in/zenziali" target="_blank" rel="noopener noreferrer">Get in Touch on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul>
+        <li><a href="https://www.linkedin.com/in/zenziali" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://github.com/zeeatwork" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      </ul>
+      <p>&copy; 2026 Zenzi Ali</p>
+    </div>
+  </footer>
+</body>
+</html>
